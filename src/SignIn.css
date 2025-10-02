@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #fafafa;
+  color: #262626;
+}
+
+.signin-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.signin-wrapper {
+  width: 100%;
+  max-width: 350px;
+}
+
+.signin-box {
+  background-color: #ffffff;
+  border: 1px solid #dbdbdb;
+  border-radius: 1px;
+  padding: 40px 40px 20px;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  margin-bottom: 32px;
+}
+
+.logo h1 {
+  font-family: 'Billabong', cursive;
+  font-size: 51px;
+  font-weight: normal;
+  color: #262626;
+  text-align: center;
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.signin-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-group {
+  position: relative;
+}
+
+.signin-input {
+  width: 100%;
+  height: 38px;
+  padding: 9px 0 7px 8px;
+  border: 1px solid #dbdbdb;
+  border-radius: 3px;
+  background-color: #fafafa;
+  font-size: 12px;
+  color: #262626;
+}
+
+.signin-input:focus {
+  outline: none;
+  border-color: #a8a8a8;
+  background-color: #ffffff;
+}
+
+.signin-input::placeholder {
+  color: #8e8e8e;
+  font-size: 12px;
+}
+
+.signin-button {
+  width: 100%;
+  height: 32px;
+  background-color: #0095f6;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s;
+}
+
+.signin-button:hover:not(:disabled) {
+  background-color: #1877f2;
+}
+
+.signin-button:disabled {
+  background-color: #b2dffc;
+  cursor: not-allowed;
+}
+
+.signin-button.loading {
+  background-color: #b2dffc;
+  cursor: not-allowed;
+}
+
+.message {
+  padding: 8px;
+  margin-top: 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.message.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.forgot-password {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.forgot-password a {
+  color: #00376b;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+.signup-box {
+  background-color: #ffffff;
+  border: 1px solid #dbdbdb;
+  border-radius: 1px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.signup-box p {
+  font-size: 14px;
+  color: #262626;
+}
+
+.signup-box a {
+  color: #0095f6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-box a:hover {
+  text-decoration: underline;
+}
+
+.app-download {
+  text-align: center;
+}
+
+.app-download p {
+  font-size: 14px;
+  color: #262626;
+  margin-bottom: 20px;
+}
+
+.download-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.download-buttons img {
+  height: 40px;
+  cursor: pointer;
+}
+
+.download-buttons img:hover {
+  opacity: 0.8;
+}
+
+/* Responsive design */
+@media (max-width: 450px) {
+  .signin-container {
+    padding: 0;
+  }
+  
+  .signin-box {
+    border: none;
+    background-color: transparent;
+    padding: 40px 20px 20px;
+  }
+  
+  .signup-box {
+    border: none;
+    background-color: transparent;
+  }
+}
+
+/* Add Billabong font for Instagram logo */
+@import url('https://fonts.googleapis.com/css2?family=Billabong&display=swap');
