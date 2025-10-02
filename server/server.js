@@ -8,7 +8,11 @@ const PORT = process.env.PORT || 5000;
 
 // Middleware
 app.use(cors({
-  origin: ['http://localhost:3000', 'https://your-netlify-app.netlify.app'], // We'll update this with your actual Netlify URL
+  origin: [
+    'https://sparkling-dragon-749242.netlify.app',
+    'https://68de4d0adefa5556ac21b041--sparkling-dragon-749242.netlify.app'
+  ],
+  methods: ['GET', 'POST'],
   credentials: true
 }));
 app.use(express.json());
